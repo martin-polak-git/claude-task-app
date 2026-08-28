@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aufgabenliste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Aufgabenliste</h1>
+
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-title" placeholder="Titel" required maxlength="80">
+      <textarea id="task-description" placeholder="Beschreibung (optional)" rows="2" maxlength="500"></textarea>
+      <button type="submit">Aufgabe hinzufügen</button>
+    </form>
+
+    <div class="columns">
+      <section class="column">
+        <h2>Offen <span id="open-count" class="count"></span></h2>
+        <ul id="open-list" class="task-list"></ul>
+        <p id="open-empty" class="empty-hint">Keine offenen Aufgaben.</p>
+      </section>
+
+      <section class="column">
+        <h2>Erledigt <span id="done-count" class="count"></span></h2>
+        <ul id="done-list" class="task-list"></ul>
+        <p id="done-empty" class="empty-hint">Noch keine Aufgaben erledigt.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
